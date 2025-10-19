@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Exemple Tableau.vcxproj" Id="31bf796f-e54a-4911-9ad0-ac01e3246fc9" />
+</Solution>
